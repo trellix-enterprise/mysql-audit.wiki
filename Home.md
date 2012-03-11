@@ -2,4 +2,5 @@
 
 * [[Feature List]]
 * [[Installation]]
+* [[Configuration]]
 * [[License]]
