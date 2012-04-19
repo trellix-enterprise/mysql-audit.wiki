@@ -2,5 +2,6 @@
 
 * [[Installation]]
 * [[Configuration]]
+* [[Issues]]
 * [[Changelog]]
 * [[License]]
