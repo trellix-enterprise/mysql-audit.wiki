@@ -1,4 +1,4 @@
-Download the latest binary release from: https://github.com/mcafee/mysql-audit/downloads.
+Download the latest binary release from: https://bintray.com/mcafee/mysql-audit-plugin/release.
 
 Development snapshot builds are available at: https://bintray.com/mcafee/mysql-audit-plugin/dev-snapshot. These builds are right off the trunk. They are usually stable, but do have a higher chance of containing new bugs.  
 
