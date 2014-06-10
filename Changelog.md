@@ -1,3 +1,8 @@
+## v1.0.5
+* Added MySQL offests up to: 5.5.38 and 5.6.19
+* MariadDB 5.5 support. Note there is a separate binary build available for MariaDB.
+
+
 ## v1.0.4
 * Added MySQL offsets up to: 5.1.73, 5.5.35 and 5.6.15.
 * New configuration option: audit_whitelist_users: Comma separated list of white-listed users whose queries are not recorded.
