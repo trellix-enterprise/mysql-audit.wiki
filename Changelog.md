@@ -1,4 +1,4 @@
-## v1.0.6 (Not yet released)
+## v1.0.6
 * Added MySQL offests up to: 5.5.39 and 5.6.20
 * New feature: write a header message at start of logging or on file flush (both file and socket logging options). Includes new configuration parameter: `audit_header_msg` to control if the header message is enabled/disabled (default enabled). Header message is in json format. Sample json message: `{"msg-type":"header","date":"1404402497645","audit-version":"1.0.0-99999","audit-protocol-version":"1.0","hostname":"debian","mysql-version":"5.5.23-1~dotdeb.0","mysql-program":"/usr/sbin/mysqld","mysql-socket":"/var/run/mysqld/mysqld.sock","mysql-port":"3306"}`
 * New feature: password masking. Passwords will be masked in the audit log. New configuration variables added: `audit_password_masking_cmds` and `audit_password_masking_regex`.
