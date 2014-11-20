@@ -8,6 +8,6 @@ Make sure to include the full MySQL Server version and AUDIT Plugin version. To 
 
     status
 
-Please include with the issue the output of the AUDIT plugin in the MySQL error log. Log file location can be queried by running the following command:
+Please include with the issue all AUDIT plugin settings used for configuration in `my.cnf` and the output of the AUDIT plugin in the MySQL error log. Error log file location can be queried by running the following command:
 
     show global variables like 'log_error'
