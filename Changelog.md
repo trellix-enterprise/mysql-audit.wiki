@@ -1,6 +1,6 @@
 ## v1.0.9 (dev-snapshot)
-* Added MariaDB 10.0.19 to 10.0.20 offsets
-* Added MySQL offsets up to: 5.5.44 and 5.6.25
+* Added MariaDB 10.0.19 to 10.0.21 offsets
+* Added MySQL offsets up to: 5.5.47 and 5.6.28
 * Documentation fixes. See issue: [#115](https://github.com/mcafee/mysql-audit/issues/115).
 
 ## v1.0.8 
