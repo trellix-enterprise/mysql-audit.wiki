@@ -1,4 +1,4 @@
-## v1.0.9 (dev-snapshot)
+## v1.0.9
 * Added support for MySQL 5.7.9, 5.7.10 and 5.7.11
 * Added support for MariaDB 10.1.10 through 10.1.12
 * Fixed problem with setting variables to null. See issue: [#133](https://github.com/mcafee/mysql-audit/issues/133).
