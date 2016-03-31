@@ -1,3 +1,7 @@
+## v1.1.0 (dev-snapshot)
+* Added support for MariaDB 10.1.13.
+* Reformatted the code, including making line endings consistent.
+
 ## v1.0.9
 * Added support for MySQL 5.7.9, 5.7.10 and 5.7.11
 * Added support for MariaDB 10.1.10 through 10.1.12
