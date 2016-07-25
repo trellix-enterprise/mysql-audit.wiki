@@ -6,3 +6,9 @@
 * [[Issues]]
 * [[Changelog]]
 * [[License]]
+
+
+<a href="https://scan.coverity.com/projects/postgresql-audit">
+  <img alt="Coverity Scan Build Status"
+       src="https://scan.coverity.com/projects/9664/badge.svg"/>
+</a>
