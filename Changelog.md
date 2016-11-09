@@ -1,5 +1,5 @@
 ## v1.1.0 (dev-snapshot)
-* Added support for MariaDB 10.0.25-10.0.28, 10.1.13-10.1.18, 5.5.49 - 5.5.53.
+* Added support for MariaDB 10.0.25-10.0.28, 10.1.13-10.1.19, 5.5.49 - 5.5.53.
 * Added support for MySQL 5.5.49 - 5.5.53, 5.6.30 - 5.6.34, 5.7.12 - 5.7.16.
 * Updated to latest YAJL and PCRE libraries.
 * Fixed an Autoconf warning in yajl/src/Makefile.am.
