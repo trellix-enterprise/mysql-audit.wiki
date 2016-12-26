@@ -1,9 +1,11 @@
-## v1.1.1 (dev-snapshot)
+## v1.1.2 (dev-snapshot)
+
+## v1.1.1
 * Added support for MySQL 5.5.54, 5.6.35, and 5.7.17.
-* Added support for MariaDB 10.1.20.
+* Added support for MariaDB 10.1.20, and 5.5.54.
 * Changed algorithm for allocation of trampoline page on 64 bit systems when MySQL is loaded into the lower 32 bits of the address space.  Should address issue [#150](https://github.com/mcafee/mysql-audit/issues/150) and possibly some of the others.
 * Fixed a bug such that an empty connect message is not created for the MySQL 5.7 "pre authenticate" event.
-* Added offsets for client capabilities (all versions) and for session connect attributes (MySQL 5.6 and 5.7).
+* Added offsets for client capabilities (all versions) and for session connect attributes (MySQL 5.6 and 5.7). The default is to log the connection attributes but not the capabilities.
 * Updated the offset-extract.sh script. **If you have extracted offsets on your own, you should rerun the script to make the new offsets available.**
 * Added two new configuration variables: `audit_client_capabilities` (all versions) and `audit_sess_connect_attr` (MySQL 5.6 and 5.7). Both default to `ON`.
 * Improved the plugin's behavior on systems where `skip_name_resolve` is set in MySQL, particularly for Percona server.
