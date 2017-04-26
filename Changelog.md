@@ -1,5 +1,6 @@
-## v1.1.2 (dev-snapshot)
-* Added support for MariaDB 10.1.21 - 10.1.22, and 10.0.29 - 10.0.30.
+## v1.1.2
+* Added support for MySQL 5.5.55, 5.6.36, and 5.7.18.
+* Added support for MariaDB 5.5.55, 10.1.21 - 10.1.22, and 10.0.29 - 10.0.30.
 * Fix issue [#155](https://github.com/mcafee/mysql-audit/issues/155).
 * Add more information to each record:
     * For connections via Unix Domain Socket, PID, application name, and OS user name of process on the other end of the connection.
