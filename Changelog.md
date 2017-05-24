@@ -1,4 +1,7 @@
-## v1.1.3
+## v1.1.4 (dev-snapshot)
+Added support for MariaDB 10.0.31.
+
+## v1.1.3 (release)
 * Added support for MySQL 5.5.56.
 * Added support for MariaDB 5.5.56 and 10.1.23.
 * New configuration variable, `audit_json_socket_write_timeout`, which provides a timeout in milliseconds for writes to the JSON socket.  Current value is 1000 (= 1 second).  This should prevent the plugin from causing any lockouts of MySQL.
