@@ -1,5 +1,5 @@
 ## v1.1.4 (dev-snapshot)
-Added support for MariaDB 10.0.31.
+Added support for MariaDB 10.0.31 and 10.1.24.
 
 ## v1.1.3 (release)
 * Added support for MySQL 5.5.56.
