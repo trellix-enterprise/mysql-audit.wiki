@@ -1,0 +1,1 @@
+The `date` field in the JSON output is the Unix time of day, in units of milliseconds.
