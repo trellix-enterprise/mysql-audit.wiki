@@ -4,5 +4,6 @@
 * [[Troubleshooting]]
 * [[Configuration]]
 * [[Issues]]
+* [[Miscellaneous Notes]]
 * [[Changelog]]
 * [[License]]
