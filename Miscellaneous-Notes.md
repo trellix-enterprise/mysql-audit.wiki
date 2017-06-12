@@ -1,1 +1,1 @@
-The `date` field in the JSON output is the Unix time of day, in units of milliseconds.
+The `date` field in the JSON output is the Unix time of day, in units of milliseconds.  Note that "Unix time of day" is always UTC (aka GMT).
