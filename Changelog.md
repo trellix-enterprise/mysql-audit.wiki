@@ -1,4 +1,4 @@
-## v1.1.4 (dev-snapshot)
+## v1.1.4 (release)
 * Added support for MariaDB 10.0.31, 10.1.24 - 10.1.25, and 10.2.0 - 10.2.6.
 * The plugin can now be renamed.
 * The socket "unable to connect" message is logged as a warning the first time.
