@@ -5,7 +5,7 @@
 * The plugin now correctly retrieves the port for a remote connection on MySQL 5.7.
 * If a user-id doesn't have a username and is negative, it is logged as [unknown].
 
-## v1.1.3 (release)
+## v1.1.3
 * Added support for MySQL 5.5.56.
 * Added support for MariaDB 5.5.56 and 10.1.23.
 * New configuration variable, `audit_json_socket_write_timeout`, which provides a timeout in milliseconds for writes to the JSON socket.  Current value is 1000 (= 1 second).  This should prevent the plugin from causing any lockouts of MySQL.
