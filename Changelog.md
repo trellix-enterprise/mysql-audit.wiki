@@ -1,5 +1,5 @@
 ## v1.1.5 (dev-snapshot)
-* Added support for MariaDB 10.2.7.
+* Added support for MariaDB 10.2.7 and 5.5.57.
 
 ## v1.1.4 (release)
 * Added support for MariaDB 10.0.31, 10.1.24 - 10.1.25, and 10.2.0 - 10.2.6.
