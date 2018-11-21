@@ -1,7 +1,12 @@
+## v1.1.7 (release)
+* Added support for MySQL 5.5.60, 5.5.61, 5.6.39, 5.6.40, 5.6.41, 5.7.22 and 5.7.23.
+* Added support for MariaDB 5.5.60, 5.5.61, 10.0.35, 10.0.36, 10.1.32 - 10.1.36 and 10.2.14 - 10.2.18.
+* Added support for Percona 5.7.20-19, 5.7.21-20.
+
 ## v1.1.6 (dev-snapshot)
 * Added support for MySQL 5.5.59, 5.6.39, and 5.7.21.
 * Added support for MariaDB 5.5.59, 10.0.34, 10.1.31, and 10.2.12 - 10.2.13.
-* Added support for Percona 5.7.20-19, 5.7.21-20.
+* Added support for Percona 5.7.22-21, 5.7.23-22.
 
 ## v1.1.5 (release)
 * Removed support for MySQL 5.1, all versions.
