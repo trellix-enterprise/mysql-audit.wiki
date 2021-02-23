@@ -1,3 +1,8 @@
+## v1.1.8 (release)
+* Added support for Percona	5.7.31-34
+* Added support for MySQL	5.6.50, 5.7.32
+* Added support for MariaDB	10.2.36, 10.2.35, 10.1.48
+
 ## v1.1.7 (release)
 * Added support for Percona	5.7.30-33, 5.7.29-32, 5.7.28-31, 5.7.27-30, 5.7.20-19, 5.7.21-20, 5.7.26-29.
 * Added support for MySQL 	8.0.22, 8.0.21, 8.0.20, 8.0.19, 8.0.18, 8.0.17, 8.0.16, 8.0.15, 8.0.14, 
