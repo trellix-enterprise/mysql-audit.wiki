@@ -2,6 +2,7 @@
 * Added support for Percona	5.7.31-34
 * Added support for MySQL	5.6.50, 5.7.32
 * Added support for MariaDB	10.2.36, 10.2.35, 10.1.48
+* Added os_user and appname details in events, where available.
 
 ## v1.1.7 (release)
 * Added support for Percona	5.7.30-33, 5.7.29-32, 5.7.28-31, 5.7.27-30, 5.7.20-19, 5.7.21-20, 5.7.26-29.
