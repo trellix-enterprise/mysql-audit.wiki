@@ -1,3 +1,11 @@
+## v1.1.8 (release)
+Added support for:
+* Percona  64-bit  5.7.32-35, 5.7.33-36
+* MySQL  64-bit   8.0.23, 5.7.33, 5.6.51
+* MariaDB 64-bit  10.2.37, 10.5.4, 10.5.5, 10.5.6, 10.5.7, 10.5.8, 10.5.9
+* MySQL  32-bit   5.7.33, 5.6.51
+Plugin now provides OS User and Application details in events for MariaDB, where available.
+
 ## v1.1.7a (release)
 * Added support for Percona	5.7.31-34
 * Added support for MySQL	5.6.50, 5.7.32
